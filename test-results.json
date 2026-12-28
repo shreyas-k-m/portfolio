@@ -1,0 +1,350 @@
+{
+  "revision": "v4 - Graphite + Amber",
+  "browser": "Chromium 144.0.7559.96",
+  "method": "Standalone HTML rendered in-memory using Playwright set_content. Navigation to file/localhost is restricted in this runtime; no host deployment was tested.",
+  "widths": [
+    320,
+    375,
+    390,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "total": 65,
+  "passed": 65,
+  "results": [
+    {
+      "name": "Page content preserved from v3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resume-data.js unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "config.js unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "assets/Shreyas-K-M-Resume.docx unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Original uploaded resume preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Standalone embedded resume byte integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No old lime colors in presentation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Graphite background",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Amber primary button",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Silver secondary color",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Browser theme color",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "320px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "320px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "375px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "375px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "390px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "390px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "768px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "768px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1024px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1024px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1280px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1280px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1440px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1440px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1920px: no horizontal overflow",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "1920px: expanded projects fit",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "Mobile menu opens",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile menu uses graphite surface",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Escape closes mobile menu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Project filter: all",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "Project filter: healthcare",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "Project filter: provider",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "Project filter: security",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "Project filter: logistics",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "Project accordion opens",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Project accordion closes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Resume viewer opens",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Resume download bytes match uploaded document",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Escape closes dialog",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Six built-in browser checks pass",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PASS badges remain green",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Browser report downloads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Valid JSON passes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Invalid fields fail",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Failure text remains red",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Malformed JSON handled",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Pipeline success simulation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Pipeline failure blocks release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Keyboard quick navigation opens",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quick navigation filters",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Reduced-motion preference honored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Animation toggle changes state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Resume link hover remains dark on amber",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Resume format label remains readable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Main text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 16.74
+    },
+    {
+      "name": "Secondary text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 11.51
+    },
+    {
+      "name": "Muted text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 7.68
+    },
+    {
+      "name": "Quiet text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 5.62
+    },
+    {
+      "name": "Button text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 10.94
+    },
+    {
+      "name": "Contact supporting text contrast >= 4.5:1",
+      "passed": true,
+      "detail": 7.76
+    },
+    {
+      "name": "PASS badge contrast >= 4.5:1",
+      "passed": true,
+      "detail": 9.78
+    },
+    {
+      "name": "FAIL badge contrast >= 4.5:1",
+      "passed": true,
+      "detail": 7.67
+    },
+    {
+      "name": "No browser JavaScript errors",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "No external HTTP requests",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "limitations": [
+    "Not a full accessibility audit.",
+    "Not tested in Firefox, Safari or physical mobile devices.",
+    "File-URL and HTTP navigation were not validated because of runtime browser policy.",
+    "The original Word resume was not edited."
+  ]
+}
